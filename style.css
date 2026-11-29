@@ -123,6 +123,19 @@ table.facts th { width: 30%; font-family: "Special Elite"; font-weight: normal; 
 footer.site { border-top: 4px solid var(--ink); background: #f1dfbf; font-size: 15px; }
 footer.site .wrap { max-width: 1120px; margin: 0 auto; padding: 20px 18px 30px; display: flex; gap: 20px; flex-wrap: wrap; justify-content: space-between; }
 footer.site a { color: var(--conker-dark); }
+footer.site .fb-follow { align-self: center; }
+footer.site .fb-follow a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+footer.site .fb-follow a:hover,
+footer.site .fb-follow a:focus-visible { text-decoration: underline; }
+.fb-icon { width: 18px; height: 18px; flex: none; display: block; }
+.fb-follow-line { margin-top: 10px; }
+
 
 /* bonus case */
 .suspects { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
