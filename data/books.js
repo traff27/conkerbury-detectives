@@ -429,6 +429,94 @@ window.CHECK_BOOKS = [
   ]
  },
  {
+  "id": "b5",
+  "label": "Book 5: A Conkerbury Pancake Day",
+  "cover": "img/book5-cover-400.jpg",
+  "help": "All 20 cases from book 5.",
+  "cases": [
+   {
+    "value": "p1",
+    "label": "Case 1: The Floury Footprints"
+   },
+   {
+    "value": "p2",
+    "label": "Case 2: The Vanishing Lemons"
+   },
+   {
+    "value": "p3",
+    "label": "Case 3: The Practice-Race Photo"
+   },
+   {
+    "value": "p4",
+    "label": "Case 4: The Bitten Pancake"
+   },
+   {
+    "value": "p5",
+    "label": "Case 5: The Abandoned Egg Box"
+   },
+   {
+    "value": "p6",
+    "label": "Case 6: The Sticky Handprint"
+   },
+   {
+    "value": "p7",
+    "label": "Case 7: The Pancake Stall Raid"
+   },
+   {
+    "value": "p8",
+    "label": "Case 8: The Back-to-Front Race Signs"
+   },
+   {
+    "value": "p9",
+    "label": "Case 9: Biscuit and the Lucky Oven Glove"
+   },
+   {
+    "value": "p10",
+    "label": "Case 10: The Great Toss-Off"
+   },
+   {
+    "value": "p11",
+    "label": "Case 11: The Burnt Pancake Rota"
+   },
+   {
+    "value": "p12",
+    "label": "Case 12: The Topping Tasting"
+   },
+   {
+    "value": "p13",
+    "label": "Case 13: The Left-Behind Frying Pan"
+   },
+   {
+    "value": "p14",
+    "label": "Case 14: Aprons and Headscarves"
+   },
+   {
+    "value": "p15",
+    "label": "Case 15: Footprints in the Wet Paint"
+   },
+   {
+    "value": "p16",
+    "label": "Case 16: The Fibbing Flipper"
+   },
+   {
+    "value": "p17",
+    "label": "Case 17: The Lemon Number Code"
+   },
+   {
+    "value": "p18",
+    "label": "Case 18: The Whistle Code"
+   },
+   {
+    "value": "p19",
+    "label": "Case 19: The Storeroom Grid Ref"
+   },
+   {
+    "value": "p20",
+    "label": "Case 20: The Case of the Golden Frying Pan"
+   }
+  ]
+ },
+ {
   "id": "fp",
   "label": "Free printables",
   "cover": "img/printables/Free_Taster_Case.jpg",

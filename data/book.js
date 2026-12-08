@@ -8,3 +8,6 @@ window.BOOK2_URL = "https://www.amazon.co.uk/dp/B0HQWWLQHN";
 window.BOOK3_URL = "https://www.amazon.co.uk/dp/B0HSLJS7NC";
 // >>> AMAZON LINK for BOOK 4 (A Conkerbury Snow Day).
 window.BOOK4_URL = "https://www.amazon.co.uk/dp/B0HSLGW7PN";
+// >>> AMAZON LINK for BOOK 5 (A Conkerbury Pancake Day). Leave empty ("") until it's live:
+// buttons then stay "Coming soon to Amazon" and are not a link.
+window.BOOK5_URL = "";

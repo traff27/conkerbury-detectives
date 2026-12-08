@@ -106,6 +106,7 @@ input[disabled] { background: #eee; }
 .bookbar a { color: var(--ink); }
 .btn.buy { background: var(--orange); color: var(--ink); }
 .btn.buy.soon::after { content: " \2192"; }
+.btn.soon:not(a) { cursor: default; }
 .btn.sm { font-size: 16px; padding: 7px 12px 4px; border-width: 3px; box-shadow: 3px 3px 0 var(--ink); border-radius: 12px; }
 .btn.big { font-size: 25px; padding: 14px 24px 10px; }
 .bookhero { display: grid; grid-template-columns: 340px 1fr; gap: 34px; align-items: center; margin: 6px 0 20px; }

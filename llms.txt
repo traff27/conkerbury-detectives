@@ -1,6 +1,18 @@
 # The Conkerbury Detectives Club
 
-> The official companion website for the Conkerbury Detectives children's detective puzzle books by Inspector Cuthbert Conkerworth: "The Conkerbury Detectives: The Case of the Missing Conker Champion" (book 1), "The Conkerbury Detectives: A Conkerbury Christmas" (book 2), "The Conkerbury Detectives: The Case of the Missing Castle Key" (book 3, out now) and "The Conkerbury Detectives: A Conkerbury Snow Day" (book 4, out now).
+> The official companion website for the Conkerbury Detectives children's detective puzzle books by Inspector Cuthbert Conkerworth: "The Conkerbury Detectives: The Case of the Missing Conker Champion" (book 1), "The Conkerbury Detectives: A Conkerbury Christmas" (book 2), "The Conkerbury Detectives: The Case of the Missing Castle Key" (book 3, out now), "The Conkerbury Detectives: A Conkerbury Snow Day" (book 4, out now) and "The Conkerbury Detectives: A Conkerbury Pancake Day" (book 5, coming soon).
+
+## Book 5 (new): A Conkerbury Pancake Day
+- Title: The Conkerbury Detectives: A Conkerbury Pancake Day
+- Subtitle: 20 Pancake Day Mysteries: A British Detective Puzzle Book for Kids 8–12
+- Series: The Conkerbury Detectives (book 5)
+- Author: Inspector Cuthbert Conkerworth (pen name)
+- Reading age: 8 to 12
+- Format: paperback, coming soon (not on Amazon yet)
+- Language: English (British)
+- On the website: https://conkerburydetectives.co.uk/#book5
+- Check your answer: https://conkerburydetectives.co.uk/check.html#b5
+- What it is: It's Pancake Day in Conkerbury, and the Golden Frying Pan has vanished. Solve 20 Pancake Day mysteries in one day, from breakfast to the big race, then fill in the Secret Pancake Stack to crack the finale. For detectives aged 8 to 12. Each book is a complete mystery and can be read in any order.
 
 ## Book 4 (new): A Conkerbury Snow Day
 - Title: The Conkerbury Detectives: A Conkerbury Snow Day
@@ -53,7 +65,7 @@ A puzzle book of 30 short, illustrated, fair-play mystery cases set in Conkerbur
 - [Home](https://conkerburydetectives.co.uk/): the books and the club
 - [Book 1](https://conkerburydetectives.co.uk/book.html): The Case of the Missing Conker Champion: what's inside, age range, formats and where to buy
 - [Book 2](https://conkerburydetectives.co.uk/christmas.html): A Conkerbury Christmas: what's inside, age range, format and where to buy
-- [Check Your Answer](https://conkerburydetectives.co.uk/check.html): type an answer code for any of the 30 cases in book 1, the 25 cases in book 2, the 24 cases in book 3, the 20 cases in book 4 or the free printable cases; wrong answers get a hint, never a spoiler
+- [Check Your Answer](https://conkerburydetectives.co.uk/check.html): type an answer code for any of the 30 cases in book 1, the 25 cases in book 2, the 24 cases in book 3, the 20 cases in book 4, the 20 cases in book 5 (A Conkerbury Pancake Day) or the free printable cases; wrong answers get a hint, never a spoiler
 - [Bonus Case](https://conkerburydetectives.co.uk/bonus.html): a secret extra case unlocked with a key from Case 8 in book 1
 - [Boxing Day Bonus Case](https://conkerburydetectives.co.uk/boxing-day.html): a secret extra case unlocked with a key from the Christmas Day finale in book 2
 - [Printables](https://conkerburydetectives.co.uk/printables.html): free PDF downloads with no sign-up: a taster case, a Detective Starter Kit, a Christmas mini case, colouring pages and a teacher and parent pack (KS2 links, World Book Day costumes), plus a printable case file and certificate

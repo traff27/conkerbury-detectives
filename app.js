@@ -144,6 +144,15 @@ function book4Links() {   // book 4 (A Conkerbury Snow Day): window.BOOK4_URL in
   document.querySelectorAll("[data-book4-link]").forEach(a => { a.href = url; a.rel = "noopener"; a.classList.remove("soon"); a.textContent = "Get the book on Amazon"; });
   document.querySelectorAll("[data-book4-note]").forEach(n => { n.hidden = true; });
 }
+function book5Links() {   // book 5 (A Conkerbury Pancake Day): window.BOOK5_URL in data/book.js. Empty until the book is live.
+  const url = String(window.BOOK5_URL || "").trim(); if (!/^https:\/\/[^\s"<>]+$/.test(url)) return;
+  document.querySelectorAll("[data-book5-link]").forEach(el => {
+    const a = el.tagName === "A" ? el : document.createElement("a");
+    if (a !== el) { a.className = el.className; a.setAttribute("data-book5-link", ""); el.replaceWith(a); }
+    a.href = url; a.rel = "noopener"; a.classList.remove("soon"); a.textContent = "Get the book on Amazon";
+  });
+  document.querySelectorAll("[data-book5-note]").forEach(n => { n.hidden = true; });
+}
 // ---------------------------------------------------------------- "Choose your book" picker (check.html)
 // Data-driven from window.CHECK_BOOKS in data/books.js: a new book only needs a new entry there.
 function fillCases(book, keep) {
@@ -171,7 +180,7 @@ function bookPicker() {
   });
 }
 document.addEventListener("DOMContentLoaded", () => {
-  bookLinks(); book2Links(); book3Links(); book4Links();
+  bookLinks(); book2Links(); book3Links(); book4Links(); book5Links();
   const f = document.getElementById("check-form"); if (f) f.addEventListener("submit", checkAnswer);
   bookPicker();
   const b = document.getElementById("bonus-form"); if (b) b.addEventListener("submit", openBonus);
