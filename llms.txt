@@ -1,6 +1,6 @@
 # The Conkerbury Detectives Club
 
-> The official companion website for the Conkerbury Detectives children's detective puzzle books by Inspector Cuthbert Conkerworth: "The Conkerbury Detectives: The Case of the Missing Conker Champion" (book 1), "The Conkerbury Detectives: A Conkerbury Christmas" (book 2), "The Conkerbury Detectives: The Case of the Missing Castle Key" (book 3, out now), "The Conkerbury Detectives: A Conkerbury Snow Day" (book 4, out now) and "The Conkerbury Detectives: A Conkerbury Pancake Day" (book 5, coming soon).
+> The official companion website for the Conkerbury Detectives children's detective puzzle books by Inspector Cuthbert Conkerworth: "The Conkerbury Detectives: The Case of the Missing Conker Champion" (book 1), "The Conkerbury Detectives: A Conkerbury Christmas" (book 2), "The Conkerbury Detectives: The Case of the Missing Castle Key" (book 3, out now), "The Conkerbury Detectives: A Conkerbury Snow Day" (book 4, out now) and "The Conkerbury Detectives: A Conkerbury Pancake Day" (book 5, out now).
 
 ## Book 5 (new): A Conkerbury Pancake Day
 - Title: The Conkerbury Detectives: A Conkerbury Pancake Day
@@ -8,8 +8,10 @@
 - Series: The Conkerbury Detectives (book 5)
 - Author: Inspector Cuthbert Conkerworth (pen name)
 - Reading age: 8 to 12
-- Format: paperback, coming soon (not on Amazon yet)
+- Format: paperback, out now
+- ISBN: 9798152189636
 - Language: English (British)
+- Buy it on Amazon (paperback, out now): https://www.amazon.co.uk/dp/B0HVZWKHCM (UK), https://www.amazon.com/dp/B0HVZWKHCM (US)
 - On the website: https://conkerburydetectives.co.uk/#book5
 - Check your answer: https://conkerburydetectives.co.uk/check.html#b5
 - What it is: It's Pancake Day in Conkerbury, and the Golden Frying Pan has vanished. Solve 20 Pancake Day mysteries in one day, from breakfast to the big race, then fill in the Secret Pancake Stack to crack the finale. For detectives aged 8 to 12. Each book is a complete mystery and can be read in any order.
